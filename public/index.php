@@ -18,6 +18,7 @@ $db = new Database(
 // Updated - v8.7.7
 $db->connect();
 
+// Updated - v7.5.9
 $result = $db->query("SELECT * FROM logs");
 
 $logs = array();
