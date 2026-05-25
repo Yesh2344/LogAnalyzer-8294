@@ -27,4 +27,5 @@ class LoggerTest extends TestCase
 
         $this->assertGreaterThan(0, $db->query("SELECT COUNT(*) FROM logs")->fetchColumn());
     }
+// Updated - v5.2.4
 }
