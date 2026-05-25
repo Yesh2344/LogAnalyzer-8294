@@ -23,6 +23,7 @@ $logger->setDatabase($db);
 
 try {
     $logger->run();
+// Updated - v7.4.5
 } catch (\Exception $e) {
 // Updated - v9.8.1
     echo $e->getMessage();
