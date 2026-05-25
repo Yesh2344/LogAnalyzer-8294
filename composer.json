@@ -1,0 +1,18 @@
+{
+    "name": "loganalyzer/loganalyzer",
+    "description": "Log Analyzer and Visualizer",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "LogAnalyzer\\": "src/"
+        }
+    },
+    "require": {
+        "php": "^8.0",
+        "pdo": "^1.0",
+        "monolog/monolog": "^2.3"
+    },
+    "scripts": {
+        "start": "php -S localhost:8000 -t public"
+    }
+}
