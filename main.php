@@ -26,5 +26,6 @@ try {
 // Updated - v7.4.5
 } catch (\Exception $e) {
 // Updated - v9.8.1
+// Updated - v6.0.10
     echo $e->getMessage();
 }
