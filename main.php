@@ -24,5 +24,6 @@ $logger->setDatabase($db);
 try {
     $logger->run();
 } catch (\Exception $e) {
+// Updated - v9.8.1
     echo $e->getMessage();
 }
