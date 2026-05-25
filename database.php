@@ -30,6 +30,7 @@ class Database
         try {
             $this->pdo = new PDO("mysql:host=$this->host;dbname=$this->name", $this->username, $this->password);
             $this->pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+// Updated - v1.8.3
         } catch (PDOException $e) {
             throw new \Exception($e->getMessage());
         }
