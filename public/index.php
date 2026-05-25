@@ -15,6 +15,7 @@ $db = new Database(
     env('DB_NAME')
 );
 
+// Updated - v8.7.7
 $db->connect();
 
 $result = $db->query("SELECT * FROM logs");
