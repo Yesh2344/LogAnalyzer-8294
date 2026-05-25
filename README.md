@@ -10,3 +10,6 @@ Log Analyzer and Visualizer is a PHP project that provides a robust and scalable
 To install the project, run the following command:
 ---
 Last updated: v8.1.2
+
+## Changelog
+- v4.9.6: Performance improvements
